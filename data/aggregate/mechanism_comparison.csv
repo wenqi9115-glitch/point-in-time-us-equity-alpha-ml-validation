@@ -1,0 +1,4 @@
+variant,eligible_week_ratio,development_rank_ic,development_rolling20_rank_ic_min,development_spread,development_rolling20_spread_min,research_2025_rank_ic,research_2025_neutral_spread,research_2025_raw_spread,mechanism_supported,inherited_rolling_gate_pass,candidate_gate
+baseline_full_carry,1.0,0.0363811445,-0.0127192605,0.0017168916,-0.0106683079,0.0345984141,-0.0014813546,-0.0102616852,False,False,False
+freshness_le20,0.9651162791,0.0464278674,-0.0130236385,0.0045587595,-0.0137780555,0.0780532135,0.0082385584,-0.0010914357,True,False,False
+source_event_first_week,0.4379844961,0.0543617694,,0.0043971097,,0.0701031591,0.0054718753,-0.0028311698,False,False,False

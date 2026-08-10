@@ -1,0 +1,8 @@
+metric,value,unit,interpretation
+selected_observations,200,count,Locked high-impact observations across four failure episodes
+return_path_reconstruction_rate,1.0,fraction,Selected observations reproduced from CRSP source paths
+bottom_leg_adverse_share_all_tails,0.631679,fraction,Bottom-ranked names dominated adverse contribution across audited tails
+bottom_leg_adverse_share_selected,0.848434,fraction,Bottom leg share within the selected high-impact subset
+large_price_move_adverse_share_selected,0.719565,fraction,Genuine large price moves explained most selected adverse contribution
+delisting_adverse_share_selected,0.005825,fraction,Delisting effects were economically small in the selected subset
+maximum_single_observation_share,0.026407,fraction,No single record explained a failure episode

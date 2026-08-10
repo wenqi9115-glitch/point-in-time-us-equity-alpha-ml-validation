@@ -1,0 +1,57 @@
+{
+  "project": "Point-in-Time US Equity Alpha Research & ML Validation System",
+  "status": "completed_no_candidate",
+  "public_release_scope": "aggregate_evidence_only",
+  "frozen_dataset": {
+    "security_weeks": 226078,
+    "securities": 814,
+    "weekly_groups": 467,
+    "source_events": 26487,
+    "primary_features": 89,
+    "feature_families": 13,
+    "sha256": "460209c510d0a65acbcae32ea34d424a9ec072b4e74626a75bd90d91c6e90322"
+  },
+  "evaluation": {
+    "development_years": [2021, 2022, 2023, 2024],
+    "research_diagnostic_year": 2025,
+    "research_diagnostic_is_pristine_holdout": false,
+    "training_windows": ["expanding", "rolling_3y", "rolling_5y"],
+    "official_oos_rows_per_model": 129794,
+    "official_oos_weeks": 258,
+    "primary_target": "continuous_neutral_excess_10d",
+    "secondary_target": "raw_excess_10d",
+    "rolling_window_weeks": 20,
+    "newey_west_lag_weeks": 2,
+    "tail_fraction": 0.2
+  },
+  "point_in_time_contract": {
+    "signal_anchor": "last available close in each W-FRI group",
+    "first_return_date": "first trading session strictly after the signal anchor",
+    "inactive_and_delisted_retained": true,
+    "outer_labels_used_for_fit_or_early_stopping": false,
+    "risk_state_used_as_alpha_features": false
+  },
+  "models": [
+    "equal_family_baseline",
+    "lightgbm_huber",
+    "catboost_huber",
+    "lightgbm_lambdarank",
+    "catboost_yetirank",
+    "qlib_doubleensemble"
+  ],
+  "promotion_gate": {
+    "requires_data_integrity": true,
+    "requires_point_in_time_correctness": true,
+    "requires_positive_cross_sectional_signal": true,
+    "requires_nonnegative_rolling_minima": true,
+    "requires_positive_post_cost_economics": true,
+    "requires_independent_evidence": true,
+    "conjunctive": true
+  },
+  "decision": {
+    "stable_alpha_found": false,
+    "promotable_candidate": null,
+    "quantconnect_handoff": false,
+    "retrain_on_inspected_panel": false
+  }
+}
